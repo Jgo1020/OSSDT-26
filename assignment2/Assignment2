@@ -88,7 +88,7 @@ git push -u origin feature/intro
 
 用途：将本地分支推送到远程仓库。
 
-（网页操作）：在 GitHub 页面发起 PR，检查差异后点击 Merge 合并。
+网页操作：在 GitHub 页面发起 PR，检查差异后点击 Merge 合并。
 
 阶段二：冲突制造与解决
 
